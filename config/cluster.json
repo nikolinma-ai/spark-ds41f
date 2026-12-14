@@ -135,7 +135,7 @@
     "--host",
     "0.0.0.0",
     "--port",
-    "8000",
+    "8888",
     "--tokenizer-mode",
     "deepseek_v41",
     "--dtype",
@@ -215,7 +215,7 @@
     "launch_enabled": true,
     "repository": "https://github.com/christopherowen/spark-ds41f.git",
     "path": "{home}/projects/spark-ds41f",
-    "ready_url": "http://127.0.0.1:8000/v1/models",
+    "ready_url": "http://127.0.0.1:8888/v1/models",
     "ready_timeout_seconds": 3600
   },
   "kernel_backend": "tilelang",

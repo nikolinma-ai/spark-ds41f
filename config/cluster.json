@@ -373,7 +373,7 @@
         "transport": "oneshot-direct"
       },
       "sizing": {
-        "max_model_len": 1048576,
+        "max_model_len": 524288,
         "max_num_seqs": 16,
         "max_num_batched_tokens": 6144,
         "kv_cache_memory_bytes": 5268045824,
